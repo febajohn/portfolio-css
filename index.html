@@ -10,42 +10,67 @@
     <section class="container">
 
     <!-- Header Section -->
-  <header class="header">
-    <nav class="nav">
-      <h1 class="logo">Jarket Rustlin</h1>
-   <div class="navcard">
-  <ul class="nav-links">
-    <li><a href="website.html">Home</a></li>
-    <li><a href="#hero">Hero</a></li>
-    <li><a href="#about">About Us</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#latest">Service</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</div>
-    
+<header class="header">
+  <nav class="nav">
+    <h1 class="logo">Feba Anna John</h1>
+
+    <!-- Desktop Nav -->
+    <div class="navcard">
+      <ul class="nav-links">
+        <li><a href="website.html">Home</a></li>
+        <li><a href="#hero">Hero</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#latest">Service</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Right Side Buttons -->
     <div class="navhead">
-  <a href="#">
-    <img src="./image/night-mode.png" alt="dark mode" class="darkmode" id="demo" onclick="btnmode()">
-  </a>    <button class="contact-btn">Contact</button>
-      </div>
-    </nav>
+      <a href="#">
+        <img src="./image/night-mode.png" alt="dark mode" class="darkmode" id="demo" onclick="btnmode()">
+      </a>   
+     
+   <button class="contact-btn">
+  Contact
+  <img src="./image/right-up.png" alt="arrow" class="btn-icon" />
+</button>
 
+      <img src="./image/menu.png" alt="menu" class="resicon">
+    </div>
+  </nav>
 
-  </header>
+  <!-- Sidebar for Mobile -->
+  <div class="sidebar">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#hero">Hero</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#latest">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
 
  <!-- Hero Section -->
   <section class="hero" id="hero">
 
 
-   <img class="avatar" src="./image/avatar.avif">
-   <p class="title">Hi! I'm Jarket Rustlin</p>
+   <img class="avatar" src="./image/febimg.png">
+   <p class="title">Hi! I'm Feba Anna John</p>
    <h1 class="herotitle">Front end developer as a <br/> React developer</h1>
    <p class="herodetail">Energetic Front-End Developer with 1 year of experience in designing and developing attractive,<br/> responsive websites.
      Clear understanding of modern technology best design and practice.</p>
-     <button class="herocontact">Contact Me</button>
+     <button class="herocontact">contact me
+      <img src="./image/right-arrow.png" alt="" style="width: 13px;">
+     </button>
     <a href="./image/FebaJohnResume.pdf" download="FebaJohnResume.pdf">
-  <button class="heroresume">Resume</button>
+  <button class="heroresume">my resume
+    <img src="./image/download.png" alt="" style="width: 16px;">
+  </button>
 </a>
   </section>
 
@@ -60,7 +85,7 @@
     <div class="aboutparent">
         <div class="aboutleft">
 
-            <img src="./image/aboutimg.avif" alt="" class="aboutimg">
+            <img src="./image/febaimg.png" alt="" class="aboutimg">
         </div>
         <div class="aboutright">
             <p class="leftpara">I am an experienced Frontend Developer with over a decade of professional expertise in the <br/> field. Throughout my career, I have had the privilege of collaborating with prestigious <br/> organizations, contributing to their success and growth.</p>
@@ -123,7 +148,7 @@
 
    <section class="work" id="work">
 
-    <h1 class="abouttitle">My Work</h1>
+    <h1 class="abouttitle" style="font-size: 50px; ">My Sevice</h1>
     <p class="workcontent">Building responsive websites that deliver exceptional user experiences. Crafting clean, efficient <br/>code for seamless functionality.</p>
 
 <div class="card-containerd">
@@ -132,15 +157,15 @@
     <div class="cardwork">
       <img src="./image/design.png" class="codeimgd">
       <div class="card-content">
-        <h3>Web Design</h3>
+        <h3 style="text-align: left">Web Design</h3>
         <p class="workcontentd">Skilled in designing responsive, visually appealing, and user-centric website layouts that enhance user engagement and brand identity.</p>
         <p class="readmore">Read More</p>
       </div>
     </div>
       <div class="cardwork">
-      <img src="./image/ux.png" class="codeimgd">
+      <img src="./image/uiux.png" class="codeimgd">
       <div class="card-content">
-        <h3>UI/ UX Design</h3>
+        <h3 style="text-align: left">UI/ UX Design</h3>
         <p class="workcontentd">Proficient in creating intuitive, user-friendly interfaces and seamless experiences through wireframing, prototyping, and usability testing.</p>
          <p class="readmore">Read More</p>
       </div>
@@ -149,7 +174,7 @@
       <div class="cardwork">
       <img src="./image/web.png" class="codeimgd">
       <div class="card-content">
-        <h3>Web Development</h3>
+        <h3 style="text-align: left">Web Development</h3>
         <p class="workcontentd">Expert in developing fully functional websites with clean code, optimized performance, and cross-browser compatibility.</p>
          <p class="readmore">Read More</p>
       </div>
@@ -158,6 +183,8 @@
 
 
    </section>
+
+
    <section>
 
     <!-- My Latest Work -->
@@ -165,8 +192,8 @@
 
    <section class="latest" id="latest">
 
-   <h1 class="abouttitle">Latest Work</h1>
-   <p class="workcontent">Welcome to my web development portfolio! Explore a collection of projects showcasing my expertise in front-end development.</p>
+   <h1 class="abouttitle">My Latest Work</h1>
+   <p class="workcontent">Welcome to my web development portfolio! Explore a collection of projects <br/> showcasing my expertise in front-end development.</p>
 
 
 
@@ -175,9 +202,9 @@
     <!-- Card 1 -->
     <div class="cardworkd">
       <img src="./image/netflix.avif" class="codeimgdd">
-      <div class="cardcont">
+      <div class="card-content">
         <h3>Netflix Clone</h3>
-        <p>React Js</p>
+
 
       </div>
     </div>
@@ -186,7 +213,7 @@
       <div class="card-content">
      
           <h3>Ecommerce </h3>
-        <p>React Js</p>
+
       </div>
     </div>
 
@@ -195,7 +222,7 @@
       <div class="card-content">
         
          <h3>Youtube</h3>
-        <p>React Js</p>
+   
       </div>
     </div>
 
@@ -204,7 +231,7 @@
       <div class="card-content">
      
           <h3>Ecommerce </h3>
-        <p>React Js</p>
+     
       </div>
     </div>
 
@@ -236,13 +263,13 @@
 
   <div>
 
-     <h1 class="footerhead">Jarket Rustlin</h1>
+     <h1 class="footerhead">Feba Anna John</h1>
    </div>
 
     <div class="footerdet">
 
       <img src="./image/email.png" alt="" class="emailimg">
-      <p class="emailhead">jarket@gmail.com</p>
+      <p class="emailhead">febamol22@gmail.com</p>
     </div>
 
 
